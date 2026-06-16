@@ -73,11 +73,17 @@ metadata:
 涉及下载/安装/保存文件的操作，优先使用上述路径。
 路径格式统一使用 Windows 双反斜杠（`\\`）写法。
 
-### 原则十一：Git 上传规则
+### 原则十一：Git 上传与自动同步
 上传本地项目到 GitHub 时：
 - **整个项目一次性上传**，不要一个一个文件传
 - 使用 `git add .` → `git commit` → `git push` 完整流程
 - 确保 `.gitignore` 已配置好再上传
+
+### 原则十二：备份时自动同步仓库
+备份脚本（`D:\OpenClaw备份\backup.sh`）每次运行时，会自动执行：
+- 将 `workspace/skills/` 下 4 个自定义 skill 的最新版本同步到 `D:\Liyw\02-项目\openclaw-skills\`
+- 检测到变更后自动 commit 并推送到 GitHub 和 Gitee
+- 规则写入了 backup.sh 和 备份策略.md，双重保险
 
 ### 原则三：专业代理工作流
 当让我创建一个技能（skill）或项目时，按照以下工作流执行：
