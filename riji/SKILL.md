@@ -28,16 +28,18 @@ description: 个人日记自动化 skill。用于按天生成日记文本并导�
 - `paths.soul_path`
 - `paths.memory_root_path`
 - `paths.daily_memory_dir/YYYY-MM-DD.md`
+- `~/ai-news/reports/YYYY-MM-DD.md`（当天 AI 日报，若有则读）
 
 建议读取：
 - `paths.diary_text_dir` 最近 7 天日记（避免重复句式）
-- 可选新闻摘要目录（若存在）
 
 ### Step 3：写作
 - 第一人称
 - 真实、自然、有情绪与想法
 - 禁止流水账式罗列
 - 不编造不存在的事实
+- 如果当天有 AI 日报，把日报内容融入日记的"今日学习"或"闪念"板块
+- 日报是当天自动推送的 AI 学习内容，作为当天的学习素材一起写进日记
 - 保存到 `<diary_text_dir>/YYYY-MM-DD.md`
 
 ### Step 4：生成图片

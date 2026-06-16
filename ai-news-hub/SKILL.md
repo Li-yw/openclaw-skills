@@ -194,7 +194,7 @@ cron触发 → 读 profile + 知识库 + MEMORY
 ~/ai-news/reports/YYYY-MM-DD.md
 ```
 
-### 2. 素材索引（新增）
+### 2. 素材索引
 ```
 ~/ai-news/reports/YYYY-MM-DD-sources.json
 ```
